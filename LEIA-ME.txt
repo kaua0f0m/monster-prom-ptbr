@@ -1,0 +1,28 @@
+MONSTER PROM - TRADUÇÃO PT-BR  v1.0.0
+=====================================
+Tradução de fãs, sem fins lucrativos e sem vínculo com a Beautiful Glitch,
+feita por IA (Claude Code), com nomes e estilo definidos pelo criador.
+Você precisa ter o Monster Prom original na Steam.
+
+COMO INSTALAR
+  1. Feche o jogo.
+  2. Dê dois cliques em Instalar-MonsterProm-PTBR.exe
+  3. Digite 1 (Instalar) e Enter. Leva um ou dois minutos.
+  4. Abra o jogo pela Steam.
+
+  Se o Windows mostrar "O Windows protegeu o computador", clique em
+  "Mais informações" e depois em "Executar assim mesmo". O programa não é
+  assinado digitalmente; alguns antivírus o marcam por engano.
+
+COMO DESINSTALAR
+  Rode o instalador de novo e digite 2 (Restaurar), ou use na Steam:
+  Propriedades > Arquivos instalados > Verificar integridade.
+
+DEPOIS DE UMA ATUALIZAÇÃO DO JOGO
+  Feita para a build 20786767 da Steam. Se o jogo mudar, o instalador avisa
+  e não mexe em nada.
+
+CRÉDITOS
+  Criador: kaua0f0m
+  Tradução: Claude Code, modelo de IA da Anthropic
+  Jogo original: Beautiful Glitch

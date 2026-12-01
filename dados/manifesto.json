@@ -1,0 +1,142 @@
+{
+ "level0": {
+  "patch": "level0.patch",
+  "original": "a6388e114235d44c5897ebed4824e98dc59a4f94",
+  "traduzido": "91aed2be9a50f27330f637097bf20861e7626670",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level1": {
+  "patch": "level1.patch",
+  "original": "eeebdc89caa3a24d413148af714c456b1cd73a8c",
+  "traduzido": "ff279a602afce00e0fca5917b9b2f7537d37f6a4",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level10": {
+  "patch": "level10.patch",
+  "original": "d7e665bcc014fdf14409589d1f9eabba1dba42d9",
+  "traduzido": "a7311daf0b88aec57105bfc4ec8cfbf018a9c263",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level11": {
+  "patch": "level11.patch",
+  "original": "9e6403638fc465ea677e7e137b43382727468dec",
+  "traduzido": "bab676c55f82d3bad6101cc8c02c56f133a31f61",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level12": {
+  "patch": "level12.patch",
+  "original": "ed456483b3301ff1d7e6b10fbc0367ace11df303",
+  "traduzido": "229665b873adfd1084c898c9ccdaa283ddccc8c9",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level14": {
+  "patch": "level14.patch",
+  "original": "7cf7c1d61f62b55feed7c84e4c00f4f4e1cb8962",
+  "traduzido": "d9ad0ae0b03ba9a1cca001ff80cc98c0f5bb8808",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level17": {
+  "patch": "level17.patch",
+  "original": "3b2e1bf6b6d3b9175ee55fcae54a12f0baadb9d3",
+  "traduzido": "4d68f5770276d12b8ee18645e5cc82a232de4b24",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level2": {
+  "patch": "level2.patch",
+  "original": "03a595044e56284e6e0fd8fcbbacfaa55d61d116",
+  "traduzido": "6077471a863df1d08680fc7832b6f21a711180b1",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level3": {
+  "patch": "level3.patch",
+  "original": "c1502ac561c782e3164542296764ecb7cb474e9f",
+  "traduzido": "3b4bce61f3eec9c7a7da86152b0a1d18409a48ed",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level4": {
+  "patch": "level4.patch",
+  "original": "45cfcf052cf99aebcce2e07fd4ff807bf9c36a1c",
+  "traduzido": "6c0664351f05fb3dcbe1b34d46262a7c9519f005",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level5": {
+  "patch": "level5.patch",
+  "original": "7b475ab3db3e45e42e6c0426db990cfe5bf57dea",
+  "traduzido": "d831d6f49814bcba716e0d43fa13304cb2d2858f",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level6": {
+  "patch": "level6.patch",
+  "original": "24ce4202f1ba85e08e288156c51fc4680fe5f6c4",
+  "traduzido": "1a2d1e605b76ec251a6ea6fae9067bfcf70c5103",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level7": {
+  "patch": "level7.patch",
+  "original": "709ec81583024d5160d20aa536ae661853196fb4",
+  "traduzido": "15a7dc3977f95f81073dcc3eb5925b3c18a3fd2e",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level8": {
+  "patch": "level8.patch",
+  "original": "502e56ea7e42a3590556315b8f0eb2580e19e9d2",
+  "traduzido": "60c7bb3300b2f7bf29be048fcaea265a69d7428a",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "level9": {
+  "patch": "level9.patch",
+  "original": "880a339907038d102a2e94c5b274a230d404960a",
+  "traduzido": "b34e5d856d98e9010c08e512e472d73aad28df1e",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "resources.assets": {
+  "patch": "resources.assets.patch",
+  "original": "20c5c3d449c25e6ae06315fc4b73b5a4dcc717d4",
+  "traduzido": "60c6f65ad84051bec55998f0028f430cef4bd005",
+  "resS": null,
+  "resS_sha1": null
+ },
+ "sharedassets1.assets": {
+  "patch": "sharedassets1.assets.patch",
+  "original": "43544760a94d0c31d45da9d8b3ebdd1c2909601e",
+  "traduzido": "5a08dbe5a519dbab430cb98e2044fad5ad865861",
+  "resS": "sharedassets1.assets.resS",
+  "resS_sha1": "6d73da6c05c300742bd77b96cd57906ed664ca9d"
+ },
+ "sharedassets2.assets": {
+  "patch": "sharedassets2.assets.patch",
+  "original": "6a99eaa7ea7069c5e692b89a064cd09f9d391cc1",
+  "traduzido": "c9859cecb753d3a4555a7c46acd4018ff6f9c92a",
+  "resS": "sharedassets2.assets.resS",
+  "resS_sha1": "8b38eb652d591332f272df134a6aa51405ef7d77"
+ },
+ "sharedassets4.assets": {
+  "patch": "sharedassets4.assets.patch",
+  "original": "d15e636e5a67eb503e994fde5e46dbf1d29c4c0d",
+  "traduzido": "3c2915a110eb9f63006f28b9ae2b51078772a51b",
+  "resS": "sharedassets4.assets.resS",
+  "resS_sha1": "ae71968884e876a986e754c101be648f77430760"
+ },
+ "sharedassets6.assets": {
+  "patch": "sharedassets6.assets.patch",
+  "original": "c1f58340301f284d46c5cc6f4394da44d04524bc",
+  "traduzido": "89c5ed0b56dcaf338a224e041d2c8af63b08b600",
+  "resS": "sharedassets6.assets.resS",
+  "resS_sha1": "6576aa002e564bf79a7f785d5a4608c65159954f"
+ }
+}
