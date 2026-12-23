@@ -1,4 +1,4 @@
-MONSTER PROM - TRADUÇÃO PT-BR  v1.0.0
+MONSTER PROM - TRADUÇÃO PT-BR  v1.1.0
 =====================================
 Tradução de fãs, sem fins lucrativos e sem vínculo com a Beautiful Glitch,
 feita por IA (Claude Code), com nomes e estilo definidos pelo criador.

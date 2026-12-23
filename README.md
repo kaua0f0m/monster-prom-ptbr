@@ -7,6 +7,7 @@ Tradução para português do Brasil do jogo **Monster Prom** (Beautiful Glitch,
 ## O que está traduzido
 
 - Todas as falas (cerca de 33 mil), eventos, finais, epílogos, prólogo e a prova surpresa do começo.
+- A loja (itens e falas da lojista), os avisos de desbloqueio e as legendas e o anuário da galeria.
 - Lugares, grupos, programas, produtos e trocadilhos foram adaptados para o português. Os nomes dos personagens e as marcas reais ficam em inglês.
 - Botões do menu, placas dos lugares, horários, caixas da semana, blocos de atributos, loja, desafio, selos e boa parte das figurinhas da prova foram redesenhados em português, no mesmo estilo.
 - As fontes do jogo ganharam os acentos que faltavam (ã õ â ê ô á é í ó ú à ç), inclusive as fontes de bitmap dos títulos.
@@ -42,7 +43,7 @@ Para gerar o `.exe`: `compilar.bat`.
 
 A tradução muda arquivos de `MonsterProm_Data` (as cenas `level*`, o `resources.assets` e alguns `sharedassets*.assets`). Para cada um há um patch: uma lista de trechos para copiar do arquivo original do jogador (e do `.resS` dele, quando ajuda) e os bytes novos. O instalador confere o SHA-1 do original, aplica o patch, confere o SHA-1 do resultado e só então grava. Os originais ficam em `_backup_ptbr`, dentro da pasta do jogo.
 
-Os textos traduzidos estão em `traducao/` (`falas.json` e `interface.json`, só o português), para quem quiser revisar ou continuar o trabalho num fork. Para gerar patches novos (precisa do numpy): `python ferramentas-dev/gerar_patches.py <pasta_com_os_.orig> <MonsterProm_Data_traduzido>`.
+Os textos traduzidos estão em `traducao/` (`falas.json`, `interface.json` e `loja_galeria.json`, só o português), para quem quiser revisar ou continuar o trabalho num fork. Para gerar patches novos (precisa do numpy): `python ferramentas-dev/gerar_patches.py <pasta_com_os_.orig> <MonsterProm_Data_traduzido>`.
 
 ## Ainda em inglês
 

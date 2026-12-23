@@ -37,14 +37,14 @@
  "level14": {
   "patch": "level14.patch",
   "original": "7cf7c1d61f62b55feed7c84e4c00f4f4e1cb8962",
-  "traduzido": "d9ad0ae0b03ba9a1cca001ff80cc98c0f5bb8808",
+  "traduzido": "8376fbf173439bf4226b775ad8c9fd4245b01c2a",
   "resS": null,
   "resS_sha1": null
  },
  "level17": {
   "patch": "level17.patch",
   "original": "3b2e1bf6b6d3b9175ee55fcae54a12f0baadb9d3",
-  "traduzido": "4d68f5770276d12b8ee18645e5cc82a232de4b24",
+  "traduzido": "344aa6456af3cc89844b83257c9d0a46b5d29c30",
   "resS": null,
   "resS_sha1": null
  },
@@ -79,7 +79,7 @@
  "level6": {
   "patch": "level6.patch",
   "original": "24ce4202f1ba85e08e288156c51fc4680fe5f6c4",
-  "traduzido": "1a2d1e605b76ec251a6ea6fae9067bfcf70c5103",
+  "traduzido": "a7b596e26e9e0fd38cf30ec5718de7534233e00a",
   "resS": null,
   "resS_sha1": null
  },
@@ -107,7 +107,7 @@
  "resources.assets": {
   "patch": "resources.assets.patch",
   "original": "20c5c3d449c25e6ae06315fc4b73b5a4dcc717d4",
-  "traduzido": "60c6f65ad84051bec55998f0028f430cef4bd005",
+  "traduzido": "b54135b22966d68f3de8183f8d0cc9c5ef53eb5a",
   "resS": null,
   "resS_sha1": null
  },

@@ -1,0 +1,902 @@
+[
+{
+"id": 0,
+"pt": "VER TODOS OS MODS"
+},
+{
+"id": 1,
+"pt": "MODS ATIVADOS:"
+},
+{
+"id": 2,
+"pt": "DESATIVAR TODOS"
+},
+{
+"id": 3,
+"pt": "Esperando"
+},
+{
+"id": 4,
+"pt": "Ah... a realidade é cheia de possibilidades. Cada escolha que fazemos cria universos alternativos. Existem incontáveis eventos e desfechos nessa sopa quântica que chamamos de multiverso... e mesmo assim, de algum jeito, você esgotou todos. Boas-vindas ao nada. Não tem muito o que fazer, na real."
+},
+{
+"id": 5,
+"pt": "NOVOS\nEVENTOS"
+},
+{
+"id": 6,
+"pt": "NOVOS\nDESFECHOS"
+},
+{
+"id": 7,
+"pt": "UM LENÇOL COM DOIS BURACOS"
+},
+{
+"id": 8,
+"pt": "Literalmente só um lençol branco com dois buracos pros olhos. Só sendo idiota pra confundir isso com uma fantasia de fantasma, mas a maioria dos nossos colegas é idiota..."
+},
+{
+"id": 9,
+"pt": "UM CONJUNTO DE CARTÕES COMEMORATIVOS BIZARRAMENTE ESPECÍFICOS"
+},
+{
+"id": 10,
+"pt": "Alguns desses cartões foram feitos pra situações bem improváveis. Mas, de novo, este colégio parece ser todo feito de situações bem improváveis."
+},
+{
+"id": 11,
+"pt": "UM SAQUINHO DE COCAÍNA COMUM"
+},
+{
+"id": 12,
+"pt": "A boa e velha cocaína. Nestes tempos de substâncias experimentais esquisitas com efeitos colaterais horríveis, a cocaína virou o novo sabor creme das drogas."
+},
+{
+"id": 13,
+"pt": "UM CADÁVER"
+},
+{
+"id": 14,
+"pt": "É, tô vendendo um cadáver. É tipo... um acessório de moda? Não é como se eu estivesse tentando me livrar dele."
+},
+{
+"id": 15,
+"pt": "UM PÔSTER MOTIVACIONAL"
+},
+{
+"id": 16,
+"pt": "Criar a sua arte exige anos de trabalho duro, ensinamentos de grandes mentores e toneladas de talento bruto. Mas, putz, isso parece cansativo... então vamos nos contentar com um pôster motivacional por enquanto, beleza?"
+},
+{
+"id": 17,
+"pt": "O TOTEM DE PODER DE Z'GORD, SOBERANO DOS REINOS SOMBRIOS"
+},
+{
+"id": 18,
+"pt": "Não sei bem se é seguro pro colégio (e pra todo o tecido da realidade) vender isto pra alunos. Mas uma garota precisa de um par novo de botas fodas! Então foda-se a segurança!"
+},
+{
+"id": 19,
+"pt": "UMA FANFIC ERÓTICA SOBRE DRAGÕES"
+},
+{
+"id": 20,
+"pt": "\"Calor de Dragão\", um clássico. É tão brega e idiota que não dá pra parar de ler! Nunca achei que fosse dizer isso, mas agora eu sou muito a fim de tanquinho de dragão!"
+},
+{
+"id": 21,
+"pt": "UNS ÓCULOS NADA PRÁTICOS, MAS ATÉ QUE ENGRAÇADOS"
+},
+{
+"id": 22,
+"pt": "Lembra quando isso era descolado? Agora não é mais. Mas são tão ridículos que continuam divertidos, do jeito torto deles."
+},
+{
+"id": 23,
+"pt": "UM ANEL DE SEITA"
+},
+{
+"id": 24,
+"pt": "É, eu tenho um anel de seita. Sem perguntas. É pegar ou largar."
+},
+{
+"id": 25,
+"pt": "UM SOTAQUE LATINO FALSO E SEXY"
+},
+{
+"id": 26,
+"pt": "Pra quê? O mais atraente é você ser quem é, meu bem. Mas um sotaque latino fica logo em segundo lugar, pra ser sincera."
+},
+{
+"id": 27,
+"pt": "UMA MÁSCARA DE PINGUIM"
+},
+{
+"id": 28,
+"pt": "Você quer isso, sua mente poluída? Eu não fazia ideia de que você curtia um bom e velho Wilkinson Romeno Reverso. Tenho que admitir: é meio excitante você gostar dessas sacanagens."
+},
+{
+"id": 29,
+"pt": "UM ASSESSOR DE IMPRENSA"
+},
+{
+"id": 30,
+"pt": "A vida social no colégio anda tão difícil que contratar um assessor de imprensa é super normal."
+},
+{
+"id": 31,
+"pt": "O SANGUE DE UM ANJO"
+},
+{
+"id": 32,
+"pt": "O recado aqui é que comigo ninguém se mete. Nem se for literalmente um anjo, meu bem."
+},
+{
+"id": 33,
+"pt": "UM ROMANCE RUSSO COM UMA ABORDAGEM PERSPICAZ DE QUESTÕES UNIVERSAIS COMO O AMOR E A MORTE"
+},
+{
+"id": 34,
+"pt": "Tem certeza disso? Sempre dá pra usar a Enciclopédia Online(tm) pra pegar a ideia geral e ainda fingir que leu."
+},
+{
+"id": 35,
+"pt": "UM ABSORVENTE INTERNO USADO PELA ANTIGA RAINHA DO BAILE"
+},
+{
+"id": 36,
+"pt": "Sabe como é... pros bons e velhos rituais de sangue, ou caso você seja só um esquisitão com obsessões doentias. Nem ouse me perguntar como eu consegui isso."
+},
+{
+"id": 37,
+"pt": "UMA TATUAGEM FODONA FALSA"
+},
+{
+"id": 38,
+"pt": "Tem chamas, uma caveira e até uma faca. Com isso você pode matar seus inimigos, ir pra cadeia, fazer todo mundo de vadia e depois matar essa gente também, e aí ir pra... tipo uma supercadeia? Moral na rua +9000!"
+},
+{
+"id": 39,
+"pt": "UM DISQUETE ARCANO"
+},
+{
+"id": 40,
+"pt": "Provavelmente cheio de magia misteriosa há muito esquecida, porque... quem caralhos usa disquete hoje em dia? Deve ser perigoso pra cacete, mas foda-se. Vai, coloca num computador e vê o que acontece."
+},
+{
+"id": 41,
+"pt": "UM TOMO ANTIGO DAS ARTES PROIBIDAS"
+},
+{
+"id": 42,
+"pt": "Sei lá, parece que nada de bom vai sair de dar este livro pra alguém tão brilhante quanto você... mas, cara, cansei dele me mordendo o tempo todo."
+},
+{
+"id": 43,
+"pt": "O PRESENTE QUE NÃO PARA DE DAR ALEGRIA"
+},
+{
+"id": 44,
+"pt": "Viu, eu sou esperta o bastante pra saber quando um presente precisa ser dado (yeah)"
+},
+{
+"id": 45,
+"pt": "CARVÃO"
+},
+{
+"id": 46,
+"pt": "Um pedaço de carvão. Quem mandou se comportar tão mal."
+},
+{
+"id": 47,
+"pt": "DESAFIO DE PUTT DO LEE CARVALLO"
+},
+{
+"id": 48,
+"pt": "Olha, eu sei que você ama videogame, então perguntei pro vendedor qual era o jogo que todo garoto quer."
+},
+{
+"id": 49,
+"pt": "DESENHO DE UMA CRIANÇA QUALQUER"
+},
+{
+"id": 50,
+"pt": "Eu sei que a composição não é lá essas coisas e que a paleta de cores não tem profundidade; mas vai se foder, é um presente."
+},
+{
+"id": 51,
+"pt": "UM SUÉTER SEXY"
+},
+{
+"id": 52,
+"pt": "Coça pra caralho; mas a forma vem antes da função, porra."
+},
+{
+"id": 53,
+"pt": "UM BILHETE DE LOTERIA PREMIADO"
+},
+{
+"id": 54,
+"pt": "O melhor prêmio é dividir."
+},
+{
+"id": 55,
+"pt": "UMA SALADA MUITO BOA"
+},
+{
+"id": 56,
+"pt": "Vai te fazer rir à beça."
+},
+{
+"id": 57,
+"pt": "UM FANTOCHE DE MEIA"
+},
+{
+"id": 58,
+"pt": "Se você é uma criatura tão horrível que não tem amigos, sempre dá pra fazer os seus!"
+},
+{
+"id": 59,
+"pt": "ARMA DE NATAL"
+},
+{
+"id": 60,
+"pt": "Reza a lenda que antigamente o Papai Noel dava chumbo, e não carvão, pra quem se comportava mal."
+},
+{
+"id": 61,
+"pt": "O CAGÃO"
+},
+{
+"id": 62,
+"pt": "Acredite ou não, isto é uma coisa muito religiosa."
+},
+{
+"id": 63,
+"pt": "UM KIT SATANISTA"
+},
+{
+"id": 64,
+"pt": "Todo mundo que é descolado quer ser amigo do Satã!"
+},
+{
+"id": 65,
+"pt": "VOCÊ QUER EMOÇÃO!? SOCA ISSO NA SUA MEIA DE NATAL!"
+},
+{
+"id": 66,
+"pt": "AULAS DE CONTROLE MENTAL"
+},
+{
+"id": 67,
+"pt": "Porque dentro de cada pessoa existe um servo em potencial!"
+},
+{
+"id": 68,
+"pt": "UM ENCONTRO COM A VALERIE"
+},
+{
+"id": 69,
+"pt": "Caramba, se eu soubesse que dava pra dar encontros de presente, tinha economizado uma grana."
+},
+{
+"id": 70,
+"pt": "UM LIMÃO"
+},
+{
+"id": 71,
+"pt": "Isto é um limão. Eu preciso mesmo explicar cada coisinha que vendo aqui?"
+},
+{
+"id": 72,
+"pt": "O MEDALHÃO AMALDIÇOADO DE WINSTON MONTGOMERY"
+},
+{
+"id": 73,
+"pt": "Um medalhão que carrega não só uma maldição, mas também a triste história do romance condenado entre Winston Montgomery e a misteriosa Esmeralda."
+},
+{
+"id": 74,
+"pt": "GUIA VAL DE SOBREVIVÊNCIA PARA FAZER AMIZADE COM GÓRGONAS"
+},
+{
+"id": 75,
+"pt": "Como uma Oberlin, eu tenho uma das habilidades mais úteis pra sobreviver neste colégio: saber como não irritar a Vera. E, por um preço, você também pode aprender."
+},
+{
+"id": 76,
+"pt": "TEORIAS DA CONSPIRAÇÃO SOBRE POR QUE VOCÊ NUNCA VIU KALE POR AQUI"
+},
+{
+"id": 77,
+"pt": "Tipo, a essa altura você só quer uma desculpa pra ser esquisito, então acho que dá pra ganhar uma grana com isso."
+},
+{
+"id": 78,
+"pt": "CARTA DE AGRADECIMENTO"
+},
+{
+"id": 79,
+"pt": "Um bilhete muito especial... pra você."
+},
+{
+"id": 80,
+"pt": "DROGAS MUITO ESTRANHAS"
+},
+{
+"id": 81,
+"pt": "Eu sei: tem tanta droga neste colégio que depois de um tempo cansa. Mas pode acreditar, essa parada é... outro nível."
+},
+{
+"id": 82,
+"pt": "UMA FADA NUMA GARRAFA"
+},
+{
+"id": 83,
+"pt": "Sem paciência pra ter dentes? Agora você pode trocar eles por dinheiro!"
+},
+{
+"id": 84,
+"pt": "UM CUPOM DE HISTÓRIA EXTRA GRÁTIS"
+},
+{
+"id": 85,
+"pt": "História extra nunca é demais na vida. Se você curtiu \"O Damien quer ser cabeleireiro\" ou \"Duas colegas suas na verdade são irmãs\", vai amar isto."
+},
+{
+"id": 86,
+"pt": "UM BOLETIM DE OCORRÊNCIA"
+},
+{
+"id": 87,
+"pt": "Este boletim de ocorrência revela que alguém da nossa turma anda cometendo crimes. Você nunca vai adivinhar quem! Me pague pra saber mais."
+},
+{
+"id": 88,
+"pt": "UM TÍTULO DE NOBREZA FALSO"
+},
+{
+"id": 89,
+"pt": "Isso aqui não me serve mais. Um dia te conto da vez que eu usei. Foi hilário!"
+},
+{
+"id": 90,
+"pt": "UM MAPA"
+},
+{
+"id": 91,
+"pt": "Um mapa de papel! Tão inútil e ao mesmo tempo tão vintage! Mapa online pode até ser legal, mas dá pra se cortar de verdade com o papel num mapa online?! Encerro meu caso."
+},
+{
+"id": 92,
+"pt": "CHAPÉU"
+},
+{
+"id": 93,
+"pt": "Você ganhou... uma nova chance."
+},
+{
+"id": 94,
+"pt": "UMA MUDANÇA DE LUGAR"
+},
+{
+"id": 95,
+"pt": "Você passou tanto tempo atrás do amor... talvez seja hora de finalmente ser o amor de alguém!"
+},
+{
+"id": 96,
+"pt": "Boas-vindas à minha lojinha! Compra umas merdas. Tenho merda que aumenta seus atributos; merda que te mete em aventuras novas e idiotas; até umas merdas que podem ser muito necessárias em momentos bem específicos. Então... dá uma olhada!"
+},
+{
+"id": 97,
+"pt": "Ei! Pra que estudar e se preparar pro futuro se você pode vir aqui comprar umas merdas esquisitas, né não?"
+},
+{
+"id": 98,
+"pt": "Não era pra você estar por aí tentando conquistar alguém da sua turma? Enfim, pode entrar!"
+},
+{
+"id": 99,
+"pt": "Ei! Ontem à noite li uma matéria dizendo que GRANA causa câncer de bolso a longo prazo. Você não quer ter câncer de bolso! Rápido, me dá essa GRANA perigosa que você tem aí nesses bolsos ainda saudáveis!"
+},
+{
+"id": 100,
+"pt": "Oi, sumido... quer dizer, figura. Faz um tempo. Senti sua falta. Tudo bem, pode olhar as minhas coisas."
+},
+{
+"id": 101,
+"pt": "Vamos combinar: você provavelmente vai acabar perdendo sua GRANA de um jeito idiota mesmo, então por que não gastar aqui antes? Isso se chama ser inteligente!"
+},
+{
+"id": 102,
+"pt": "Grande %CURRENTPLAYERNAME%! O que vai ser hoje?"
+},
+{
+"id": 103,
+"pt": "Ah, ficou com saudade de mim e das minhas merdas, né? Não se preocupe mais; todas essas merdas podem ser suas, se você tiver a grana. Eu não, hein!"
+},
+{
+"id": 104,
+"pt": "Tchau, figura!"
+},
+{
+"id": 105,
+"pt": "Se cuida!"
+},
+{
+"id": 106,
+"pt": "Sabe de uma coisa? Todo o lucro é doado pra uma boa causa. Alerta de spoiler: a boa causa é me comprar um celular novo. Show!"
+},
+{
+"id": 107,
+"pt": "Ah, nada melhor que cheiro de dinheiro! Bom, na verdade tem muito cheiro melhor, mas você me entendeu, né?"
+},
+{
+"id": 108,
+"pt": "Isso! Quem ia querer guardar GRANA pra faculdade quando dá pra gastar com umas coisas esquisitas que quase certamente não servem pra nada! É esse o espírito, campeão!"
+},
+{
+"id": 109,
+"pt": "E lembre-se da primeira regra do Clube da Loja: SEM REEMBOLSO!"
+},
+{
+"id": 110,
+"pt": "Eu sempre fico pasma com o tanto de gente que continua vindo comprar essas porcarias idiotas. Intrigante!"
+},
+{
+"id": 111,
+"pt": "Então você veio aqui só... pra dar oi? Que criatura esquisita... interação humana é tão ano passado."
+},
+{
+"id": 112,
+"pt": "Você entende que o sentido de ter um negócio desses é vender coisas pras pessoas, né? Acho que você não pegou a ideia, meu anjo."
+},
+{
+"id": 113,
+"pt": "Minhas coisas não são boas o bastante pra você? Que feio! Quer saber? Vai ver é você que não é boa coisa pras minhas coisas!"
+},
+{
+"id": 114,
+"pt": "Sabe qual é a minha coisa favorita no mundo? Gente que compra minhas coisas. Seja essa gente ou vaza!"
+},
+{
+"id": 115,
+"pt": "Tá, é o seguinte. Já entendi que você vem aqui por mim e não pelas minhas coisas. Justo. Da próxima vez vai ser só eu, sem loja. Quero ver se assim você enche menos o saco."
+},
+{
+"id": 116,
+"pt": "FINAIS SECRETOS\nNOVOS"
+},
+{
+"id": 117,
+"pt": "COMPRADOS:"
+},
+{
+"id": 118,
+"pt": "NÃO"
+},
+{
+"id": 119,
+"pt": "SIM"
+},
+{
+"id": 120,
+"pt": "DESBLOQUEADO!"
+},
+{
+"id": 121,
+"pt": "Você acabou de desbloquear... uma fanfic erótica sobre dragões. Isso vai ficar esquisito."
+},
+{
+"id": 122,
+"pt": "Quer entrar numa sei... clube muito, muito exclusivo? Vá até a loja!"
+},
+{
+"id": 123,
+"pt": "Prepare-se para trazer caos e destruição a este reino... É HORA DA FESTA!"
+},
+{
+"id": 124,
+"pt": "A loja agora tem... hã... uma bebida nova, talvez?"
+},
+{
+"id": 125,
+"pt": "Bateu a saudade? É um disquete!"
+},
+{
+"id": 126,
+"pt": "É hora de se enturmar com outros colegas que você nunca viu antes!"
+},
+{
+"id": 127,
+"pt": "A loja mudou... ainda que de um jeito bem sutil."
+},
+{
+"id": 128,
+"pt": "Agora você tem fofura suficiente pra começar uma porra de uma orgia!"
+},
+{
+"id": 129,
+"pt": "Você desbloqueou %COUNT% novas imagens na galeria!"
+},
+{
+"id": 130,
+"pt": "Só um livro normal, como você pode ver. O que poderia dar errado?"
+},
+{
+"id": 131,
+"pt": "O melhor presente são as pessoas que você ama."
+},
+{
+"id": 132,
+"pt": "Se a vida te der limões, desbloqueie um final secreto novo!"
+},
+{
+"id": 133,
+"pt": "Prepare-se para a triste história de amor entre Winston Montgomery e a misteriosa Esmeralda"
+},
+{
+"id": 134,
+"pt": "O que há por trás daquele olhar mortal? O que se esconde sob aquela ambição implacável?"
+},
+{
+"id": 135,
+"pt": "É hora de desvendar um dos maiores mistérios de Monster Prom! Prepare-se."
+},
+{
+"id": 136,
+"pt": "A LOJA AGORA TEM... UM MAPA DE PAPEL!? Que vintage!"
+},
+{
+"id": 137,
+"pt": "Eu prefiro a minha cheia de uísque. Mas, ei, cada um com seu gosto!"
+},
+{
+"id": 138,
+"pt": "Ihhhhhh! Alguém vai se meter em encrenca!"
+},
+{
+"id": 139,
+"pt": "Prepare-se para a leitura mais longa da sua vida em Monster Prom!"
+},
+{
+"id": 140,
+"pt": "Essa loja não para de receber os itens mais esquisitos..."
+},
+{
+"id": 141,
+"pt": "Achou que este jogo já era meta demais? Ah, você ainda vai ver..."
+},
+{
+"id": 142,
+"pt": "Tem certeza de que já viu tudo em Monster Prom? Pense de novo."
+},
+{
+"id": 143,
+"pt": "É hora de virar o jogo!"
+},
+{
+"id": 144,
+"pt": "JULIÁN QUIJANO[n]Diretor de Criação"
+},
+{
+"id": 145,
+"pt": "ELÍAS PEREIRAS[n]Programador Principal"
+},
+{
+"id": 146,
+"pt": "CORY O'BRIEN[n]Roteirista"
+},
+{
+"id": 147,
+"pt": "MAGGIE HERSKOWITZ[n]Roteirista"
+},
+{
+"id": 148,
+"pt": "ARTHUR TIEN[n]Artista Principal"
+},
+{
+"id": 149,
+"pt": "JESSE COX[n]Produtor"
+},
+{
+"id": 150,
+"pt": "Conceito da tela de seleção de jogadores"
+},
+{
+"id": 151,
+"pt": "Foto da turma"
+},
+{
+"id": 152,
+"pt": "Mapa antigo do colégio"
+},
+{
+"id": 153,
+"pt": "Esboço do mapa antigo do colégio"
+},
+{
+"id": 154,
+"pt": "Conceito do mapa antigo do colégio"
+},
+{
+"id": 155,
+"pt": "Conceito do novo mapa do colégio"
+},
+{
+"id": 156,
+"pt": "Esboço do novo mapa do colégio"
+},
+{
+"id": 157,
+"pt": "Modelo 3D do novo mapa do colégio"
+},
+{
+"id": 158,
+"pt": "Conceitos dos eventos de Oz"
+},
+{
+"id": 159,
+"pt": "Primeiro conceito do visual de Oz"
+},
+{
+"id": 160,
+"pt": "Conceitos dos eventos da Vicky"
+},
+{
+"id": 161,
+"pt": "Primeiro conceito do visual da Vicky"
+},
+{
+"id": 162,
+"pt": "Conceitos dos eventos de Brian"
+},
+{
+"id": 163,
+"pt": "Primeiro conceito do visual de Brian"
+},
+{
+"id": 164,
+"pt": "Conceitos dos eventos da Amira"
+},
+{
+"id": 165,
+"pt": "Primeiro conceito do visual da Amira"
+},
+{
+"id": 166,
+"pt": "Primeiro modelo do layout"
+},
+{
+"id": 167,
+"pt": "Primeiro conceito do visual do Liam"
+},
+{
+"id": 168,
+"pt": "Primeiro conceito colorido de Oz, Amira, Liam e Polly"
+},
+{
+"id": 169,
+"pt": "Primeiro conceito do visual da Polly"
+},
+{
+"id": 170,
+"pt": "Primeiro conceito colorido de Polly e Liam"
+},
+{
+"id": 171,
+"pt": "Primeiro conceito do visual da Miranda"
+},
+{
+"id": 172,
+"pt": "Teste de cores do visual da Miranda"
+},
+{
+"id": 173,
+"pt": "Teste de roupas da Miranda"
+},
+{
+"id": 174,
+"pt": "Primeiro conceito do visual do Scott"
+},
+{
+"id": 175,
+"pt": "Esboço de final do Scott"
+},
+{
+"id": 176,
+"pt": "Primeiro conceito do visual do Damien"
+},
+{
+"id": 177,
+"pt": "Primeiro conceito do visual da Vera"
+},
+{
+"id": 178,
+"pt": "Teste de roupas da Vera"
+},
+{
+"id": 179,
+"pt": "Teste de expressões faciais dos NPCs"
+},
+{
+"id": 180,
+"pt": "Conceito dos NPCs secundários"
+},
+{
+"id": 181,
+"pt": "Conceito colorido dos NPCs secundários"
+},
+{
+"id": 182,
+"pt": "Conceito do Coven"
+},
+{
+"id": 183,
+"pt": "Esboços dos finais de rejeição"
+},
+{
+"id": 184,
+"pt": "Esboços dos finais do baile"
+},
+{
+"id": 185,
+"pt": "Esboços dos finais secretos"
+},
+{
+"id": 186,
+"pt": "Esboço do final secreto do Liam"
+},
+{
+"id": 187,
+"pt": "Primeiro esboço do final secreto da Miranda"
+},
+{
+"id": 188,
+"pt": "Esboço de polaroid"
+},
+{
+"id": 189,
+"pt": "Teste dos primeiros logotipos"
+},
+{
+"id": 190,
+"pt": "Logotipo antigo"
+},
+{
+"id": 191,
+"pt": "Rose, por Crim[n]Twitter: @Crimr0e[n]Prêmio: Maior chance de governar um forte de travesseiros"
+},
+{
+"id": 192,
+"pt": "Arn Knutssoon, por Nick Roach[n]Prêmio: Maior chance de começar o Ragnarok[n]\"Tem gente que gosta de arte, cultura e música, outros gostam de bater nas coisas com força. Eu sou o primeiro tipo.\""
+},
+{
+"id": 193,
+"pt": "Holden, por Evune"
+},
+{
+"id": 194,
+"pt": "Ezekiel, por Alexej Axis[n]@gyuki[n]\"Duro feito rocha!\""
+},
+{
+"id": 195,
+"pt": "Flamme, por Anki"
+},
+{
+"id": 196,
+"pt": "Sheza, por alicethecrazyone[n]YouTube: /alicethecrazyone"
+},
+{
+"id": 197,
+"pt": "Jack Marrow, por Arkvander[n]Twitter: @Arkvander1[n]Prêmio: Palhaço da Turma / Melhor Sorriso[n]\"Você deve querer que eu diga algo tipo 'Tô com um ossão!' Mas a piada é com... Peraí, você tá anotando isso?\""
+},
+{
+"id": 198,
+"pt": "Netto Puppet, por Dull Dummy[n]Tumblr: /dull_dummy[n]Prêmio: Melhor no Artebol[n]\"Passei de ano puxando um fio de cada vez.\""
+},
+{
+"id": 199,
+"pt": "Korushi, por Alex C.[n]Prêmio: Maior chance de ser radioativo[n]\"SKREEEEONNNNK\""
+},
+{
+"id": 200,
+"pt": "Theo, por Jordan Hinson[n]Twitter: @Jordanctf[n]Prêmio: Maior chance de decepcionar[n]\"Qualquer coisa vale a pena, desde que as garotas estejam olhando\""
+},
+{
+"id": 201,
+"pt": "Ariamaki, por Ariamaki[n]AO3: Ariamaki[n]Prêmio: Maior chance de colapsar em si mesmo feito um buraco negro[n]\"Não tente achar o equilíbrio ficando no meio: busque os extremos opostos.\""
+},
+{
+"id": 202,
+"pt": "Nixi, por Shawn \"Xilln\" Lum[n]IG: @spottedpigmyemo[n]Prêmio: Maior chance de desmoronar sob pressão.[n]\"Bismuto Tecnécio Hidrogênio Iodo Magnésio Rênio Astato\""
+},
+{
+"id": 203,
+"pt": "Astrid, por Najsigt[n]Tumblr: /Najsigt[n]Prêmio: Melhor maquiagem[n]\"Um salve pra minha mãe por me fazer e pro meu pai por dar uma força.\""
+},
+{
+"id": 204,
+"pt": "Thedis, por Theda[n]Tumblr: /the-flying-beetle[n]Prêmio: Maior chance de chorar por causa de um chocolate em forma de bichinho."
+},
+{
+"id": 205,
+"pt": "Gah, por Chibigaia[n]Tumblr: /chibigaia-art[n]Prêmio: Maior chance de ser vítima de um cavaleiro[n]\"Não fica perto de mim quando eu espirro\""
+},
+{
+"id": 206,
+"pt": "Kassidy Avalon, por Kiara[n]IG: @juliettelime_[n]Prêmio: Olhos Mais Bonitos[n]\"Até mais! E boa noite.\""
+},
+{
+"id": 207,
+"pt": "Orson Berenger, por Shane Stapley[n]IG: @papa_shasta[n]Prêmio: Maior chance de roubar sua cesta de piquenique[n]\"Toda generalização é falsa, inclusive esta.\""
+},
+{
+"id": 208,
+"pt": "Chandelle, por Qsy[n]Tumblr: /qsy-draws-a-lot[n]Prêmio: Melhor compra no antiquário amaldiçoado[n]\"Il fait plus chaud l'été qu'à la montagne!\""
+},
+{
+"id": 209,
+"pt": "Rach DeVenado, por Rach (Quelis)[n]IG: @rachvza[n]Prêmio: Melhor senso de humor[n]\"Tá de brincadeira, cervo?! Eu não sou o Bambi!\""
+},
+{
+"id": 210,
+"pt": "Astrid Knott, por LunarJokester[n]IG: @lunarjokester[n]Prêmio: Maior chance de causar uma invasão alienígena[n]\"Venho em paz\""
+},
+{
+"id": 211,
+"pt": "Cyaneus, por Draconym[n]Tumblr: /draconym[n]Prêmio: Maior chance de virar comida de hiena de banheiro[n]\"Seja gay, cometa crimes\""
+},
+{
+"id": 212,
+"pt": "Foto da turma com os novos alunos"
+},
+{
+"id": 213,
+"pt": "Arte conceitual de Leonard e Dahlia"
+},
+{
+"id": 214,
+"pt": "Arte conceitual de Violet+Tate e Dmitri"
+},
+{
+"id": 215,
+"pt": "Teste de roupa alternativa da Dahlia"
+},
+{
+"id": 216,
+"pt": "Primeira versão de Violet+Tate"
+},
+{
+"id": 217,
+"pt": "Testes de roupa da Faith"
+},
+{
+"id": 218,
+"pt": "Testes de roupa da Hope"
+},
+{
+"id": 219,
+"pt": "Testes de roupa da Joy"
+},
+{
+"id": 220,
+"pt": "Arte conceitual do Colega Estudante"
+},
+{
+"id": 221,
+"pt": "Arte conceitual das expressões do Colega Estudante"
+},
+{
+"id": 222,
+"pt": "Arte conceitual do Colega Estudante (agora policial!) e da Norah"
+},
+{
+"id": 223,
+"pt": "Conceitos de monstros diferentes como Colega Estudante"
+},
+{
+"id": 224,
+"pt": "Arte conceitual da Faith Malvada"
+}
+]
